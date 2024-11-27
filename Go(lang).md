@@ -15,7 +15,7 @@ Go (or Golang) is a statically typed, compiled programming language developed by
 * Concurrency: Built-in support for parallel processing [2](https://masterofcode.com/blog/an-overview-on-golang-programming-language) [4](https://blog.learngoprogramming.com/about-go-language-an-overview-f0bee143597c?gi=7aa0f9efeb17).
 * Memory Management: Automatic garbage collection [1](https://www.w3schools.com/go/go_introduction.php).
 * Cross-platform: Works on various platforms (Windows, Mac, Linux, etc.)[1](https://www.w3schools.com/go/go_introduction.php).
-* Deployment: Easy deployment with native compilation [2](https://masterofcode.com/blog/an-overview-on-golang-programming-language).
+* Deployment: Easy deployment with native compilation [2](https://masterofcode.com/blog/an-overview-on-golang-programming-language). Also always compiles into a single AOT compiled binary with all dependencies and the Go runtime bundled inside. 😍
 
 ## Cons
 
