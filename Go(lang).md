@@ -1,3 +1,5 @@
+![Golang logo](https://miro.medium.com/v2/resize:fit:850/1*hLaGPMrWHiF28UHY-omDlQ.jpeg)
+
 Go (or Golang) is a statically typed, compiled programming language developed by Google in 2007. It was created by Robert Griesemer, Rob Pike, and Ken Thompson with the goal of combining the efficiency of compiled languages with the simplicity and ease of use of dynamic languages [1](https://www.w3schools.com/go/go_introduction.php) [2](https://masterofcode.com/blog/an-overview-on-golang-programming-language).
 
 ## Key Characteristics
