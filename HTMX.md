@@ -170,11 +170,3 @@ In this snippet [1](https://htmx.org/docs/)  :
 3. [Beginner’s Guide to htmx (DEV.to)](https://dev.to/winduptoy/a-beginner-s-guide-to-htmx-259h)  
 4. [“htmx: the director’s cut” by Carson Gross (YouTube)](https://www.youtube.com/watch?v=UGzv728orEI)
 
----
-
-### Summary
-
-htmx shines as an HTML-first solution for adding interactivity and dynamic behavior to traditionally server-rendered websites. It trades the overhead of large client-side frameworks for a simpler, attribute-driven approach that keeps application logic on the server. This minimal, progressive enhancement methodology is particularly effective for building maintainable, SEO-friendly, and performant web applications, especially where the complexity of a JavaScript SPA framework isn’t warranted.
-
-If you value a straightforward approach that leans heavily on native HTML and server logic, **htmx** offers a compelling path. Its growing community and stable library make it a modern alternative for those wishing to embrace hypermedia principles and reduce front-end overhead.
-```
